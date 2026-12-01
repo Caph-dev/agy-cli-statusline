@@ -85,7 +85,7 @@ Use `/` inside `--segments` for forced line breaks (and optional `|` for left/ri
 | `quota.eta` | Estimated time until quota runs out at the current burn rate. |
 | `cost` | Current session cost (falls back to estimated spend from local conversation DB when omitted by `agy`). |
 | `cost.today` | Estimated API-list spend since local midnight, plus call / conversation counts. |
-| `state` | Current agent state (e.g. `working`, `editing`, `idle`). |
+| `state` | Current agent state, shown in uppercase without underscores (e.g. `WORKING`, `TOOL USE`, `IDLE`). |
 | `subagents` | Active and recent subagents as an aligned multi-line `tree` (up to 4 rows with model, context, cache, cost, and live status; completed rows collapse after 10s) or single-line `inline` summary. |
 | `cycle` | Agent cycle mode. |
 | `sandbox` | Sandbox status (`on` / `off`). |

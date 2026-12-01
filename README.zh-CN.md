@@ -85,7 +85,7 @@ agy-cli-statusline preview --preset cometix
 | `quota.eta` | 配额耗尽时间 | 按当前消耗速率估算的配额耗尽剩余时间。 |
 | `cost` | 费用 | 当前会话花费（`agy` 未提供时自动回退为本机对话库估算费用）。 |
 | `cost.today` | 今日费用 | 本地 0 点起按 API 标准价估算的今日累计花费及调用/对话数。 |
-| `state` | 代理 | 代理当前运行状态（如 `working`、`editing`、`idle`）。 |
+| `state` | 代理 | 代理当前运行状态，以全大写显示且不使用下划线（如 `WORKING`、`TOOL USE`、`IDLE`）。 |
 | `subagents` | 子代理 | 展示活跃及近期子代理的列对齐树形列表 `tree`（最多 4 行，含模型、上下文、缓存、花费与实时状态，已完成约 10 秒后收起），也可切换为单行 `inline` 汇总。 |
 | `cycle` | 循环 | 代理循环模式。 |
 | `sandbox` | 沙箱 | 沙箱启用状态（`on` / `off`）。 |
